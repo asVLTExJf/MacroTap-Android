@@ -1,0 +1,9 @@
+{
+  "geode": "5.10.0",
+  "gd": { "android": "2.2081" },
+  "id": "local.macrotap",
+  "name": "MacroTap",
+  "version": "1.1.0",
+  "developer": "Local",
+  "description": "In-level touch toggle scaffold for xdBot macro playback. Playback integration is not yet available."
+}
